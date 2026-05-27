@@ -1,0 +1,978 @@
+[
+    {
+        "icao24": "4acb41",
+        "callsign": "SAS4117",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 115.23,
+        "geo_altitude": 1882.14
+    },
+    {
+        "icao24": "4acb45",
+        "callsign": "SAS4122",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 62.04,
+        "geo_altitude": 175.26
+    },
+    {
+        "icao24": "47880f",
+        "callsign": "NOZ24Q",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 235.24,
+        "geo_altitude": 11170.92
+    },
+    {
+        "icao24": "4aca84",
+        "callsign": "NSZ4113",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 142.36,
+        "geo_altitude": 3429.0
+    },
+    {
+        "icao24": "4aca85",
+        "callsign": "NSZ4353",
+        "country": "Sweden",
+        "on_ground": true,
+        "velocity": 10.29,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "4aca8d",
+        "callsign": "NOZ641",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 67.14,
+        "geo_altitude": 297.18
+    },
+    {
+        "icao24": "4aca8e",
+        "callsign": "NOZ3DB",
+        "country": "Sweden",
+        "on_ground": true,
+        "velocity": 4.37,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "47a039",
+        "callsign": "NOZ82J",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 240.42,
+        "geo_altitude": 11117.58
+    },
+    {
+        "icao24": "4aca04",
+        "callsign": "NSZ2RT",
+        "country": "Sweden",
+        "on_ground": true,
+        "velocity": 7.72,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "4aca06",
+        "callsign": "NOZ7EU",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 258.78,
+        "geo_altitude": 11559.54
+    },
+    {
+        "icao24": "4aca12",
+        "callsign": "NSZ8FI",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 139.62,
+        "geo_altitude": 1760.22
+    },
+    {
+        "icao24": "4aca0d",
+        "callsign": "NSZ3231",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 255.08,
+        "geo_altitude": 8740.14
+    },
+    {
+        "icao24": "4aca6f",
+        "callsign": "SAS99H",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 163.9,
+        "geo_altitude": 7993.38
+    },
+    {
+        "icao24": "4aca6e",
+        "callsign": "SAS43T",
+        "country": "Sweden",
+        "on_ground": true,
+        "velocity": 0.77,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "471fa7",
+        "callsign": "WZZ1ZG",
+        "country": "Hungary",
+        "on_ground": false,
+        "velocity": 198.09,
+        "geo_altitude": 10965.18
+    },
+    {
+        "icao24": "4787b3",
+        "callsign": "NOZ96Q",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 216.63,
+        "geo_altitude": 6560.82
+    },
+    {
+        "icao24": "478684",
+        "callsign": "LNOZT",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 42.55,
+        "geo_altitude": 617.22
+    },
+    {
+        "icao24": "44006c",
+        "callsign": "AUA99HC",
+        "country": "Austria",
+        "on_ground": false,
+        "velocity": 107.02,
+        "geo_altitude": 1028.7
+    },
+    {
+        "icao24": "478610",
+        "callsign": "HKS668",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 27.99,
+        "geo_altitude": 83.82
+    },
+    {
+        "icao24": "47c1f7",
+        "callsign": "NOZ431",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 80.27,
+        "geo_altitude": 800.1
+    },
+    {
+        "icao24": "4784dd",
+        "callsign": "WIF732",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 55.06,
+        "geo_altitude": 228.6
+    },
+    {
+        "icao24": "47878c",
+        "callsign": "NOZ632",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 136.95,
+        "geo_altitude": 2339.34
+    },
+    {
+        "icao24": "47878d",
+        "callsign": "NOZ7UV",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 283.74,
+        "geo_altitude": 9182.1
+    },
+    {
+        "icao24": "47873f",
+        "callsign": "NOZ8GB",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 262.7,
+        "geo_altitude": 10774.68
+    },
+    {
+        "icao24": "4785bd",
+        "callsign": "WIF1AT",
+        "country": "Norway",
+        "on_ground": true,
+        "velocity": 0.0,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "4bb21a",
+        "callsign": "THY4QN",
+        "country": "Turkey",
+        "on_ground": false,
+        "velocity": 159.69,
+        "geo_altitude": 3215.64
+    },
+    {
+        "icao24": "44ce76",
+        "callsign": "BEL2ZH",
+        "country": "Belgium",
+        "on_ground": false,
+        "velocity": 228.28,
+        "geo_altitude": 11163.3
+    },
+    {
+        "icao24": "4ab823",
+        "callsign": "NSZ5352",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 91.52,
+        "geo_altitude": 998.22
+    },
+    {
+        "icao24": "800739",
+        "callsign": "AIC157",
+        "country": "India",
+        "on_ground": false,
+        "velocity": 73.66,
+        "geo_altitude": 106.68
+    },
+    {
+        "icao24": "467891",
+        "callsign": "FNF269",
+        "country": "Finland",
+        "on_ground": false,
+        "velocity": 131.21,
+        "geo_altitude": 7452.36
+    },
+    {
+        "icao24": "4ac9e3",
+        "callsign": "SAS409",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 168.29,
+        "geo_altitude": 2964.18
+    },
+    {
+        "icao24": "4ac9e4",
+        "callsign": "SAS121",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 62.66,
+        "geo_altitude": 388.62
+    },
+    {
+        "icao24": "4ac9f4",
+        "callsign": "SAS2030",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 188.52,
+        "geo_altitude": 6164.58
+    },
+    {
+        "icao24": "4ac9f9",
+        "callsign": "SAS885",
+        "country": "Sweden",
+        "on_ground": true,
+        "velocity": 10.8,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "4ac9eb",
+        "callsign": "SAS366",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 190.23,
+        "geo_altitude": 5303.52
+    },
+    {
+        "icao24": "4ac996",
+        "callsign": "JON10",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 211.96,
+        "geo_altitude": 13235.94
+    },
+    {
+        "icao24": "4a9b14",
+        "callsign": "SEFXT",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 49.01,
+        "geo_altitude": 495.3
+    },
+    {
+        "icao24": "4ab5d5",
+        "callsign": "SAS1127",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 121.88,
+        "geo_altitude": 4625.34
+    },
+    {
+        "icao24": "484c53",
+        "callsign": "KLM61D",
+        "country": "Kingdom of the Netherlands",
+        "on_ground": false,
+        "velocity": 70.18,
+        "geo_altitude": 312.42
+    },
+    {
+        "icao24": "461f9b",
+        "callsign": "FIN4EB",
+        "country": "Finland",
+        "on_ground": true,
+        "velocity": 0.0,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "48af0b",
+        "callsign": "LOT4CE",
+        "country": "Poland",
+        "on_ground": false,
+        "velocity": 71.05,
+        "geo_altitude": 182.88
+    },
+    {
+        "icao24": "461f53",
+        "callsign": "FIN41",
+        "country": "Finland",
+        "on_ground": false,
+        "velocity": 274.62,
+        "geo_altitude": 9669.78
+    },
+    {
+        "icao24": "47947c",
+        "callsign": "NSZ2BH",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 214.19,
+        "geo_altitude": 4465.32
+    },
+    {
+        "icao24": "4ab567",
+        "callsign": "SAS59K",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 131.16,
+        "geo_altitude": 4511.04
+    },
+    {
+        "icao24": "4ab569",
+        "callsign": "SAS1138",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 128.27,
+        "geo_altitude": 4564.38
+    },
+    {
+        "icao24": "4ab56f",
+        "callsign": "SAS096",
+        "country": "Sweden",
+        "on_ground": true,
+        "velocity": 0.0,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "4afbbd",
+        "callsign": "371",
+        "country": "Sweden",
+        "on_ground": true,
+        "velocity": 0.77,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "4ab564",
+        "callsign": "SAS1260",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 92.72,
+        "geo_altitude": 640.08
+    },
+    {
+        "icao24": "4ab565",
+        "callsign": "SAS189",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 147.54,
+        "geo_altitude": 4328.16
+    },
+    {
+        "icao24": "4aacaf",
+        "callsign": "SEKEO",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 55.51,
+        "geo_altitude": 312.42
+    },
+    {
+        "icao24": "04022a",
+        "callsign": "ETH3672",
+        "country": "Ethiopia",
+        "on_ground": false,
+        "velocity": 247.3,
+        "geo_altitude": 9220.2
+    },
+    {
+        "icao24": "502d23",
+        "callsign": "BTI15M",
+        "country": "Latvia",
+        "on_ground": false,
+        "velocity": 209.68,
+        "geo_altitude": 8983.98
+    },
+    {
+        "icao24": "502d58",
+        "callsign": "BTI6UN",
+        "country": "Latvia",
+        "on_ground": false,
+        "velocity": 218.3,
+        "geo_altitude": 10370.82
+    },
+    {
+        "icao24": "502d46",
+        "callsign": "BTI1P9",
+        "country": "Latvia",
+        "on_ground": false,
+        "velocity": 215.37,
+        "geo_altitude": 9037.32
+    },
+    {
+        "icao24": "502d47",
+        "callsign": "BTI4PM",
+        "country": "Latvia",
+        "on_ground": false,
+        "velocity": 61.91,
+        "geo_altitude": 167.64
+    },
+    {
+        "icao24": "502ce4",
+        "callsign": "BTI1X9",
+        "country": "Latvia",
+        "on_ground": false,
+        "velocity": 199.22,
+        "geo_altitude": 8938.26
+    },
+    {
+        "icao24": "4aab15",
+        "callsign": "DFL5980",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 61.61,
+        "geo_altitude": 236.22
+    },
+    {
+        "icao24": "4ca2c1",
+        "callsign": "RYR4DB",
+        "country": "Ireland",
+        "on_ground": false,
+        "velocity": 219.82,
+        "geo_altitude": 6560.82
+    },
+    {
+        "icao24": "47a50d",
+        "callsign": "NOZ277",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 68.69,
+        "geo_altitude": 472.44
+    },
+    {
+        "icao24": "48e9f5",
+        "callsign": "RYR9BR",
+        "country": "Poland",
+        "on_ground": false,
+        "velocity": 260.58,
+        "geo_altitude": 11871.96
+    },
+    {
+        "icao24": "48e9f1",
+        "callsign": "RYR9XT",
+        "country": "Poland",
+        "on_ground": false,
+        "velocity": 191.57,
+        "geo_altitude": 11468.1
+    },
+    {
+        "icao24": "45ac4f",
+        "callsign": "SAS461",
+        "country": "Denmark",
+        "on_ground": false,
+        "velocity": 153.94,
+        "geo_altitude": 1524.0
+    },
+    {
+        "icao24": "45ac30",
+        "callsign": "SAS4430",
+        "country": "Denmark",
+        "on_ground": false,
+        "velocity": 216.59,
+        "geo_altitude": 11102.34
+    },
+    {
+        "icao24": "4ca1cc",
+        "callsign": "SAS2886",
+        "country": "Ireland",
+        "on_ground": false,
+        "velocity": 204.62,
+        "geo_altitude": 8930.64
+    },
+    {
+        "icao24": "4aaa6c",
+        "callsign": "DFL5910",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 81.03,
+        "geo_altitude": 327.66
+    },
+    {
+        "icao24": "47a4b2",
+        "callsign": "LNPFB",
+        "country": "Norway",
+        "on_ground": true,
+        "velocity": 0.64,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "47a31a",
+        "callsign": "NOZ31F",
+        "country": "Norway",
+        "on_ground": true,
+        "velocity": 0.0,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "155c36",
+        "callsign": "SDM6330",
+        "country": "Russian Federation",
+        "on_ground": false,
+        "velocity": 343.94,
+        "geo_altitude": 5593.08
+    },
+    {
+        "icao24": "4ca14e",
+        "callsign": "SAS739",
+        "country": "Ireland",
+        "on_ground": true,
+        "velocity": 0.0,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "503c48",
+        "callsign": "VKG4901",
+        "country": "Lithuania",
+        "on_ground": false,
+        "velocity": 204.62,
+        "geo_altitude": 11536.68
+    },
+    {
+        "icao24": "48c2a5",
+        "callsign": "RYR5SJ",
+        "country": "Poland",
+        "on_ground": false,
+        "velocity": 216.96,
+        "geo_altitude": 6918.96
+    },
+    {
+        "icao24": "45ab50",
+        "callsign": "SAS1716",
+        "country": "Denmark",
+        "on_ground": false,
+        "velocity": 205.02,
+        "geo_altitude": 7124.7
+    },
+    {
+        "icao24": "47a185",
+        "callsign": "NOZ50A",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 104.06,
+        "geo_altitude": 1783.08
+    },
+    {
+        "icao24": "78086c",
+        "callsign": "CCA855",
+        "country": "China",
+        "on_ground": false,
+        "velocity": 249.62,
+        "geo_altitude": 10248.9
+    },
+    {
+        "icao24": "47a0bf",
+        "callsign": "NSZ8HW",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 124.42,
+        "geo_altitude": 2301.24
+    },
+    {
+        "icao24": "4acaa5",
+        "callsign": "SAS4434",
+        "country": "Sweden",
+        "on_ground": true,
+        "velocity": 6.43,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "4acab2",
+        "callsign": "SAS4745",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 120.05,
+        "geo_altitude": 1775.46
+    },
+    {
+        "icao24": "4acaaf",
+        "callsign": "SAS462",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 61.05,
+        "geo_altitude": 259.08
+    },
+    {
+        "icao24": "4acada",
+        "callsign": "SERVZ",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 130.68,
+        "geo_altitude": 1310.64
+    },
+    {
+        "icao24": "3c6584",
+        "callsign": "DLH8RK",
+        "country": "Germany",
+        "on_ground": false,
+        "velocity": 244.24,
+        "geo_altitude": 7932.42
+    },
+    {
+        "icao24": "3c6552",
+        "callsign": "N/A",
+        "country": "Germany",
+        "on_ground": false,
+        "velocity": 73.39,
+        "geo_altitude": 381.0
+    },
+    {
+        "icao24": "3c64a5",
+        "callsign": "DLH5PR",
+        "country": "Germany",
+        "on_ground": false,
+        "velocity": 256.56,
+        "geo_altitude": 8305.8
+    },
+    {
+        "icao24": "460792",
+        "callsign": "OHCWO",
+        "country": "Finland",
+        "on_ground": false,
+        "velocity": 26.03,
+        "geo_altitude": 586.74
+    },
+    {
+        "icao24": "151e18",
+        "callsign": "PBD535",
+        "country": "Russian Federation",
+        "on_ground": false,
+        "velocity": 264.87,
+        "geo_altitude": 10858.5
+    },
+    {
+        "icao24": "151e07",
+        "callsign": "SDM6311",
+        "country": "Russian Federation",
+        "on_ground": false,
+        "velocity": 246.47,
+        "geo_altitude": 10843.26
+    },
+    {
+        "icao24": "4baacd",
+        "callsign": "THY8MQ",
+        "country": "Turkey",
+        "on_ground": true,
+        "velocity": 10.8,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "4601fb",
+        "callsign": "FIN317",
+        "country": "Finland",
+        "on_ground": false,
+        "velocity": 111.03,
+        "geo_altitude": 2400.3
+    },
+    {
+        "icao24": "4601fa",
+        "callsign": "FIN950",
+        "country": "Finland",
+        "on_ground": false,
+        "velocity": 146.93,
+        "geo_altitude": 6911.34
+    },
+    {
+        "icao24": "478ea8",
+        "callsign": "BNO1N",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 88.02,
+        "geo_altitude": 3611.88
+    },
+    {
+        "icao24": "47bb0a",
+        "callsign": "SAS31A",
+        "country": "Norway",
+        "on_ground": true,
+        "velocity": 0.0,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "4601fd",
+        "callsign": "FIN4DU",
+        "country": "Finland",
+        "on_ground": false,
+        "velocity": 144.01,
+        "geo_altitude": 5692.14
+    },
+    {
+        "icao24": "478e27",
+        "callsign": "WIF5H",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 221.11,
+        "geo_altitude": 11186.16
+    },
+    {
+        "icao24": "478ce7",
+        "callsign": "WIF7BJ",
+        "country": "Norway",
+        "on_ground": true,
+        "velocity": 9.77,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "484133",
+        "callsign": "KLM82J",
+        "country": "Kingdom of the Netherlands",
+        "on_ground": false,
+        "velocity": 233.56,
+        "geo_altitude": 11635.74
+    },
+    {
+        "icao24": "4791dd",
+        "callsign": "NOZ93E",
+        "country": "Norway",
+        "on_ground": true,
+        "velocity": 3.6,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "45a1cb",
+        "callsign": "SHW18H",
+        "country": "Denmark",
+        "on_ground": false,
+        "velocity": 58.44,
+        "geo_altitude": 335.28
+    },
+    {
+        "icao24": "459a65",
+        "callsign": "FRO684",
+        "country": "Denmark",
+        "on_ground": false,
+        "velocity": 126.25,
+        "geo_altitude": 1120.14
+    },
+    {
+        "icao24": "48ada9",
+        "callsign": "LOT3FB",
+        "country": "Poland",
+        "on_ground": true,
+        "velocity": 7.72,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "48ada1",
+        "callsign": "LOT4AT",
+        "country": "Poland",
+        "on_ground": false,
+        "velocity": 152.47,
+        "geo_altitude": 5113.02
+    },
+    {
+        "icao24": "4cafd8",
+        "callsign": "SAS1204",
+        "country": "Ireland",
+        "on_ground": false,
+        "velocity": 250.83,
+        "geo_altitude": 7162.8
+    },
+    {
+        "icao24": "4cafd7",
+        "callsign": "SAS184",
+        "country": "Ireland",
+        "on_ground": true,
+        "velocity": 0.06,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "47808a",
+        "callsign": "WIF795",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 104.23,
+        "geo_altitude": 3177.54
+    },
+    {
+        "icao24": "47808d",
+        "callsign": "WIF3TN",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 83.42,
+        "geo_altitude": 975.36
+    },
+    {
+        "icao24": "461e18",
+        "callsign": "FIN2KE",
+        "country": "Finland",
+        "on_ground": false,
+        "velocity": 227.79,
+        "geo_altitude": 12633.96
+    },
+    {
+        "icao24": "4caee0",
+        "callsign": "SAS35T",
+        "country": "Ireland",
+        "on_ground": false,
+        "velocity": 167.74,
+        "geo_altitude": 3459.48
+    },
+    {
+        "icao24": "4d23a3",
+        "callsign": "EWG5PC",
+        "country": "Malta",
+        "on_ground": false,
+        "velocity": 193.44,
+        "geo_altitude": 10226.04
+    },
+    {
+        "icao24": "4caf7e",
+        "callsign": "SAS016",
+        "country": "Ireland",
+        "on_ground": false,
+        "velocity": 228.51,
+        "geo_altitude": 11132.82
+    },
+    {
+        "icao24": "45c86b",
+        "callsign": "FLI459",
+        "country": "Denmark",
+        "on_ground": false,
+        "velocity": 179.93,
+        "geo_altitude": 3345.18
+    },
+    {
+        "icao24": "45c86c",
+        "callsign": "FLI103",
+        "country": "Denmark",
+        "on_ground": false,
+        "velocity": 186.74,
+        "geo_altitude": 6545.58
+    },
+    {
+        "icao24": "4ab114",
+        "callsign": "SELHT",
+        "country": "Sweden",
+        "on_ground": false,
+        "velocity": 43.95,
+        "geo_altitude": 960.12
+    },
+    {
+        "icao24": "4cadda",
+        "callsign": "SAS533",
+        "country": "Ireland",
+        "on_ground": false,
+        "velocity": 231.45,
+        "geo_altitude": 11612.88
+    },
+    {
+        "icao24": "4cae75",
+        "callsign": "SAS410",
+        "country": "Ireland",
+        "on_ground": false,
+        "velocity": 176.14,
+        "geo_altitude": 6865.62
+    },
+    {
+        "icao24": "4d2303",
+        "callsign": "RYR43ZZ",
+        "country": "Malta",
+        "on_ground": true,
+        "velocity": 15.43,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "4cad87",
+        "callsign": "SAS2872",
+        "country": "Ireland",
+        "on_ground": false,
+        "velocity": 157.46,
+        "geo_altitude": 7787.64
+    },
+    {
+        "icao24": "4cad89",
+        "callsign": "SAS029",
+        "country": "Ireland",
+        "on_ground": false,
+        "velocity": 141.72,
+        "geo_altitude": 1508.76
+    },
+    {
+        "icao24": "4cad97",
+        "callsign": "SAS070",
+        "country": "Ireland",
+        "on_ground": false,
+        "velocity": 215.52,
+        "geo_altitude": 10066.02
+    },
+    {
+        "icao24": "4cad98",
+        "callsign": "SAS722",
+        "country": "Ireland",
+        "on_ground": false,
+        "velocity": 95.1,
+        "geo_altitude": 2125.98
+    },
+    {
+        "icao24": "4cad94",
+        "callsign": "SAS164",
+        "country": "Ireland",
+        "on_ground": false,
+        "velocity": 184.09,
+        "geo_altitude": 3108.96
+    },
+    {
+        "icao24": "4cad95",
+        "callsign": "SAS1557",
+        "country": "Ireland",
+        "on_ground": false,
+        "velocity": 237.82,
+        "geo_altitude": 11635.74
+    },
+    {
+        "icao24": "4d2268",
+        "callsign": "RYR3SM",
+        "country": "Malta",
+        "on_ground": false,
+        "velocity": 240.12,
+        "geo_altitude": 11247.12
+    },
+    {
+        "icao24": "47bfe0",
+        "callsign": "LNFRI",
+        "country": "Norway",
+        "on_ground": true,
+        "velocity": 0.0,
+        "geo_altitude": 0.0
+    },
+    {
+        "icao24": "47bfb3",
+        "callsign": "NOZ391",
+        "country": "Norway",
+        "on_ground": false,
+        "velocity": 242.89,
+        "geo_altitude": 11452.86
+    }
+]
